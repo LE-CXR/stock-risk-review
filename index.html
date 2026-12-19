@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>股票市场风险与分析 · 期末复习</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="side-head">
+      <div class="kicker">期末复习 · 12 讲</div>
+      <h1>股票市场风险与分析</h1>
+      <div class="sub">叶子文 · 经济系　2026 秋</div>
+    </div>
+    <div class="search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="搜索考点 / 名词 / 公式（按 / 聚焦）" autocomplete="off">
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <button class="mini" id="toCheat">速查表</button>
+      <button class="mini" id="toQuiz">自测</button>
+      <button class="mini wide" id="printBtn">打印 / 存 PDF</button>
+    </div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <h2 id="viewTitle">总览</h2>
+      <span class="pill" id="pillStat"></span>
+      <div class="grow"></div>
+      <button class="mini" id="themeBtn" title="切换浅色/深色">◐ 主题</button>
+      <span class="progress-label" id="progLabel">已复习 0 / 12</span>
+      <div class="progress"><i id="progBar"></i></div>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
