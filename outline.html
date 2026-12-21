@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>股票市场风险与分析 · 期末开卷提纲</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #e9edf2; }
+  body { font-family: "Times New Roman", "SimSun", "宋体", serif; color: #111; font-size: 9pt; line-height: 1.4; }
+  .page {
+    width: 210mm; height: 297mm; background: #fff; margin: 0 auto 6mm; position: relative;
+    padding: 11mm 11mm 13mm 11mm; page-break-after: always; overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  @media print { html, body { background: #fff; } .page { margin: 0; } }
+
+  .ph { display: flex; justify-content: space-between; font-size: 7.2pt; color: #555;
+        border-bottom: .3mm solid #333; padding-bottom: 1.2mm; margin-bottom: 2.4mm; letter-spacing: .02em; }
+  .pf { position: absolute; left: 11mm; right: 11mm; bottom: 6mm; display: flex; justify-content: space-between;
+        font-size: 7pt; color: #555; border-top: .2mm solid #999; padding-top: 1mm; }
+
+  h1 { font-family: "Microsoft YaHei", "微软雅黑", sans-serif; font-size: 25pt; margin: 0 0 1.5mm; letter-spacing: -.01em; }
+  .sub { font-size: 10.5pt; color: #333; margin-bottom: 3mm; }
+  .meta { font-size: 8pt; color: #666; margin-bottom: 5mm; }
+  h2 { font-family: "Microsoft YaHei", sans-serif; font-size: 11pt; margin: 0 0 1.6mm; padding-bottom: .6mm; border-bottom: .35mm solid #1f5eff; }
+  h3 { font-family: "Microsoft YaHei", sans-serif; font-size: 9.3pt; margin: 0 0 1mm; }
+  h3 .n { display: inline-block; background: #1f5eff; color: #fff; font-size: 7.4pt; padding: 0 1.4mm; border-radius: .8mm; margin-right: 1.2mm; vertical-align: 1px;}
+  ul { margin: 0; padding-left: 3.4mm; }
+  li { margin: 0 0 .45mm; }
+  b { font-weight: 700; }
+  .m { font-family: "Times New Roman", "SimSun", serif; font-style: italic; }
+  .num { font-family: "Times New Roman", serif; }
+  .warn { color: #b3261e; }
+  .blue { color: #1f5eff; }
+  .cols2 { column-count: 2; column-gap: 6mm; }
+  .cols3 { column-count: 3; column-gap: 5mm; }
+  .b { break-inside: avoid; margin-bottom: 2.6mm; }
+  .kv { width: 100%; border-collapse: collapse; font-size: 7.9pt; }
+  .kv th, .kv td { border-bottom: .2mm solid #c9d1db; padding: 1.05mm 1.2mm; text-align: left; vertical-align: top; }
+  .kv th { background: #eef3fd; font-family: "Microsoft YaHei", sans-serif; font-size: 7.6pt; }
+  .kv td.c { text-align: center; white-space: nowrap; }
+  .tag { font-size: 7pt; background: #eef3fd; color: #1f5eff; padding: 0 1.2mm; border-radius: .8mm; }
+  .note { font-size: 7.4pt; color: #555; }
+  .box { border: .3mm solid #1f5eff; border-radius: 1.2mm; padding: 1.8mm 2.2mm; background: #f6f9ff; margin-bottom: 2.6mm; }
+  .box h4 { margin: 0 0 .8mm; font-size: 8.6pt; font-family: "Microsoft YaHei", sans-serif; }
+  .kw { font-size: 7.6pt; line-height: 1.55; }
+  .kw span { display: inline-block; margin-right: 1.6mm; white-space: nowrap; }
+  .kw i { font-style: normal; color: #1f5eff; font-weight: 700; }
+  .idx td { font-size: 7.8pt; padding: 1mm 1.2mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .hit { background: #fff3cd; padding: 0 .6mm; }
+</style>
+</head>
+<body>
+
+<!-- ================= P1 封面 + 目录 + 关键词索引 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲（12 讲压缩版）</span><span>P1 · 封面 / 目录 / 关键词索引</span></div>
+
+  <h1>股票市场风险与分析<br>期末开卷提纲</h1>
+  <div class="sub">12 讲压缩版 · 每讲一页读得完 · 带页码与关键词索引</div>
+  <div class="meta">2026 秋 · 叶子文（经济系）　|　依据 Lecture 1–12 课件整理　|　共 6 页：P1 目录+索引 · P2 L1–L4 · P3 L5–L8 · P4 L9–L12 · P5 公式+数字 · P6 对比表+易错点</div>
+
+  <div class="box">
+    <h4>怎么用（开卷考试 3 步）</h4>
+    <ul>
+      <li><b>① 先看目录</b>：每讲一行「核心一句话 + 在 P几」，题目问哪讲直接翻页。</li>
+      <li><b>② 再查关键词</b>：看到题目里的专有名词（如 SMB、伞形信托、处置效应），在下面的关键词索引里找到讲号。</li>
+      <li><b>③ 公式看 P5</b>，别混的对比和所有坑都在 <b>P6</b>；旁边标 <span class="warn">⚠</span> 的就是易错点。</li>
+    </ul>
+  </div>
+
+  <h2>目录</h2>
+  <table class="kv idx">
+    <thead><tr><th style="width:5%">讲</th><th style="width:22%">标题</th><th>一句话核心</th><th style="width:8%">所在页</th></tr></thead>
+    <tbody>
+      <tr><td class="c">L1</td><td>股票市场是什么</td><td>股票=所有权凭证；1602/1609/1792/1933-34/1971/1990；四大功能（融资·资源配置·价格发现·风险管理）</td><td class="c">P2</td></tr>
+      <tr><td class="c">L2</td><td>中国股票市场全景</td><td>A/B/H 股；四大板块与门槛；涨跌幅 ±10/20/30%；五项费用；T+1；散户 99.76%</td><td class="c">P2</td></tr>
+      <tr><td class="c">L3</td><td>从初创到上市</td><td>股权 vs 债权；融资轮次；反稀释；对赌（俏江南）；AB 股（美团/宇树）</td><td class="c">P2</td></tr>
+      <tr><td class="c">L4</td><td>收益与风险</td><td>简单/对数收益率；波动率=标准差；VaR = μ−1.645σ；夏普 = (R−Rf)/σ</td><td class="c">P2</td></tr>
+      <tr><td class="c">L5</td><td>2000 互联网泡沫</td><td>1929 崩盘；1987 黑色星期一；LTCM；纳指 5048→1140；Pets.com</td><td class="c">P3</td></tr>
+      <tr><td class="c">L6</td><td>信息披露、噪音和信号</td><td>信息四维度；信号 vs 杂音；有限关注；信息不对称三来源；AP 假推文</td><td class="c">P3</td></tr>
+      <tr><td class="c">L7</td><td>常见市场指标与局限</td><td>EMH 三形式；A 股≈弱有效；技术指标五类；MACD；K 线</td><td class="c">P3</td></tr>
+      <tr><td class="c">L8</td><td>短期投资与长期投资</td><td>价差（零和）vs 成长（正和）；短期风险=波动，长期风险=价值毁灭</td><td class="c">P3</td></tr>
+      <tr><td class="c">L9</td><td>长期/短期投资方法</td><td>CAPM；FF3（SMB/HML）；GBM；均值回归 z 值；成对交易残差</td><td class="c">P4</td></tr>
+      <tr><td class="c">L10</td><td>系统性 / 非系统性风险</td><td>组合方差公式；分散化拐点 20–30 只；2008：MBS→CDO→CDS→雷曼</td><td class="c">P4</td></tr>
+      <tr><td class="c">L11</td><td>投资者的心理陷阱</td><td>心理账户；前景理论；处置效应；凸显理论；过度自信三种</td><td class="c">P4</td></tr>
+      <tr><td class="c">L12</td><td>极端风险：杠杆与流动性</td><td>两融/伞形/配资；2015 股灾 5178→2850；强平螺旋；救市困境</td><td class="c">P4</td></tr>
+    </tbody>
+  </table>
+
+  <h2 style="margin-top:4mm">关键词索引（看到词 → 翻哪页）</h2>
+  <div class="kw">
+    <span>梧桐树协议 <i>L1·P2</i></span><span>东印度公司 <i>L1·P2</i></span><span>阿姆斯特丹交易所 <i>L1·P2</i></span><span>黑色星期二 <i>L1·P2</i></span><span>1933 证券法 / SEC <i>L1·P2</i></span><span>纳斯达克 <i>L1·P2</i></span><span>四大经济功能 <i>L1·P2</i></span>
+    <span>A/B/H 股 <i>L2·P2</i></span><span>科创板 / 创业板 <i>L2·P2</i></span><span>北交所 <i>L2·P2</i></span><span>涨跌幅 <i>L2·P2</i></span><span>T+1 / T+0 <i>L2·P2</i></span><span>印花税 <i>L2·P2</i></span><span>ST / *ST / U / R <i>L2·P2</i></span><span>沪深港通 <i>L2·P2</i></span><span>两融门槛 <i>L2·P2</i></span><span>换手率 <i>L8·P3</i></span>
+    <span>股权 vs 债权 <i>L3·P2</i></span><span>融资轮次 <i>L3·P2</i></span><span>优先股 <i>L3·P2</i></span><span>反稀释 <i>L3·P2</i></span><span>对赌 VAM <i>L3·P2</i></span><span>俏江南 <i>L3·P2</i></span><span>AB 股 <i>L3·P2</i></span><span>美团 / 宇树 <i>L3·P2</i></span>
+    <span>简单收益率 <i>L4·P2</i></span><span>对数收益率 <i>L4·P2</i></span><span>波动率 <i>L4·P2</i></span><span>VaR <i>L4·P2</i></span><span>夏普比率 <i>L4·P2</i></span>
+    <span>柯立芝繁荣 <i>L5·P3</i></span><span>1987 黑色星期一 <i>L5·P3</i></span><span>LTCM <i>L5·P3</i></span><span>纳斯达克 5048 <i>L5·P3</i></span><span>Pets.com <i>L5·P3</i></span><span>互联网思维三前提 <i>L5·P3</i></span>
+    <span>信号 / 杂音 <i>L6·P3</i></span><span>四维度 <i>L6·P3</i></span><span>有限关注 <i>L6·P3</i></span><span>信息不对称 <i>L6·P3</i></span><span>AP 假推文 <i>L6·P3</i></span><span>联合航空 <i>L6·P3</i></span><span>风语筑 <i>L6·P3</i></span><span>四象限 <i>L6·P3</i></span>
+    <span>EMH 三形式 <i>L7·P3</i></span><span>弱有效 <i>L7·P3</i></span><span>MACD <i>L7·P3</i></span><span>K 线 <i>L7·P3</i></span><span>钝化 <i>L7·P3</i></span><span>技术指标五类 <i>L7·P3</i></span>
+    <span>价差 vs 成长 <i>L8·P3</i></span><span>量比 <i>L8·P3</i></span><span>PE / PB <i>L8·P3</i></span><span>价值毁灭 <i>L8·P3</i></span><span>核心竞争力 <i>L8·P3</i></span>
+    <span>CAPM <i>L9·P4</i></span><span>FF3 <i>L9·P4</i></span><span>SMB / HML <i>L9·P4</i></span><span>GBM <i>L9·P4</i></span><span>均值回归 <i>L9·P4</i></span><span>成对交易 <i>L9·P4</i></span><span>肥尾 <i>L9·P4</i></span>
+    <span>系统性风险 <i>L10·P4</i></span><span>组合方差 <i>L10·P4</i></span><span>2008 次贷 <i>L10·P4</i></span><span>MBS/CDO/CDS <i>L10·P4</i></span><span>雷曼 32 倍 <i>L10·P4</i></span><span>救 AIG <i>L10·P4</i></span>
+    <span>心理账户 <i>L11·P4</i></span><span>前景理论 <i>L11·P4</i></span><span>处置效应 <i>L11·P4</i></span><span>凸显理论 <i>L11·P4</i></span><span>过度自信 <i>L11·P4</i></span>
+    <span>杠杆 / 保证金 <i>L12·P4</i></span><span>margin call <i>L12·P4</i></span><span>两融 <i>L12·P4</i></span><span>伞形信托 <i>L12·P4</i></span><span>配资 / HOMS <i>L12·P4</i></span><span>5178 → 2850 <i>L12·P4</i></span><span>去杠杆螺旋 <i>L12·P4</i></span>
+  </div>
+
+
+  <div class="box" style="margin-top:3.5mm">
+    <h4>答题模板（简答 / 论述通用）</h4>
+    <ul>
+      <li><b>比较题</b>：按维度列表（本质 · 来源 · 范围 · 机制 · 结论），每个维度一句话，最后给一句判断。</li>
+      <li><b>案例题</b>：时间 + 地点/主体 + 数字 → 踩中哪个机制（如"时效验证失败"）→ 一句教训。</li>
+      <li><b>“是否同意 / 评述”</b>：先亮观点（同意 / 部分同意）→ 给依据（数据、案例、公式）→ 写一句反方最强观点 → 补限定条件（样本、假设、时期）。</li>
+      <li><b>计算题</b>：先抄公式 → 代数字 → 带单位/百分号 → 用一句话翻译结果（例：VaR 1.71% ＝ 95% 把握明天收益不低于 1.71%）。</li>
+      <li><b>没把握时</b>：先把定义写对（名词题按"定义 + 例子 + 局限"三段），引用课件里的数字与年份最稳。</li>
+    </ul>
+  </div>
+
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P1 / 6</span></div>
+</section>
+
+<!-- ================= P2: L1–L4 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P2 · Lecture 1–4（史 · 制 · 融 · 数）</span></div>
+  <div class="cols2">
+
+    <div class="b">
+      <h3><span class="n">L1</span>股票市场是什么？（史）</h3>
+      <ul>
+        <li><b>股票 = 公司所有权凭证</b>（股东是公司“老板”之一）→ 买股票是成为合伙人（股权），不是把钱借给公司（债权）。</li>
+        <li><b>股票市场 = 集中交易场所</b>：解决“想退出时找谁买”。</li>
+        <li><b>时间线</b>：1602 荷兰东印度公司（首次向公众发股）→ 1609 阿姆斯特丹交易所（世界第一个）→ 1792 梧桐树协议（24 名经纪人、华尔街 68 号）→ 1817 纽约证券和交易委员会（纽交所开端）→ 1971 纳斯达克（首个电子交易市场）→ 1990 沪深交易所。</li>
+        <li><b>1929</b>：10/24 黑色星期四、10/29 黑色星期二（道指单日 ~−12%）；1929.9 高 381 点 → 1932.7 低 41 点（<b>−89%</b>）；1954 才回到 1929 年水平（25 年）。</li>
+        <li><b>1933《证券法》</b>：强制信息披露、禁止虚假陈述和欺诈、注册制；<b>1934《证券交易法》</b>：成立 SEC、持续披露、禁止内幕交易。</li>
+        <li><b>四大经济功能</b>：融资（股权资金永久使用、无需还本）、资源配置（用脚投票）、价格发现、风险管理（分散 + 大股东减持转移风险）。</li>
+        <li>价格：极短期“可以”视为随机数字；中长期是千万人“投票”的结果（→ 做市商、高频交易策略）。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> 股票≠借给公司；1933 管发行/1934 管交易并设 SEC；1971 纳斯达克、1990 沪深。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L2</span>中国股票市场全景（制）</h3>
+      <ul>
+        <li><b>A 股</b>：境内公司 + 境内交易所 + 人民币；<b>B 股</b>：境内上市、外币交易（沪美元/深港币，已边缘化）；<b>H 股</b>：境内公司 + 港交所 + 港币；A+H 同公司两地上市 → <b>AH 溢价</b>。</li>
+        <li><b>四大板块</b>：主板（大盘蓝筹，<b>±10%</b>，开户即可）；科创板 <b>688</b>（硬科技，<b>±20%</b>，50 万+2 年）；创业板 <b>300</b>（成长，<b>±20%</b>，10 万+2 年）；北交所（专精特新，<b>±30%</b>，首日不设限，50 万+2 年，<b>公司制</b>；沪深是会员制）。</li>
+        <li>代码：沪主板 60 / 深主板 00 / 科创 688 / 创业 300。</li>
+        <li>主板门槛：3 年累计净利 &gt;3000 万（或 3 年经营现金流 &gt;5000 万 / 营收 &gt;3 亿）；股本 ≥5000 万；开业 ≥3 年且近 3 年连续盈利。</li>
+        <li><b>五费</b>：印花税 <b>0.05%（仅卖出）</b>、过户费 0.001%、经手费 0.003%、证管费 0.002%、佣金（可谈）。</li>
+        <li>标识：<b>ST</b> 其他风险警示；<b>*ST</b> 退市风险警示（连亏 3 年）；<b>PT</b> 特别转让；<b>U</b> 未盈利；<b>R</b> 可两融。</li>
+        <li><b>沪深港通</b>：2014 沪港通、2016 深港通；港股通 = 前 20 交易日日均 ≥50 万 + 知识测试 + C4。</li>
+        <li><b>港股</b>：无涨跌幅、T+0、T+2 交收（T+3 提现）。<b>A 股</b>：T+1、涨跌停、<b>1 手=100 股</b>（买入）、最小变动 0.01 元。</li>
+        <li><b>散户主导</b>：投资者 &gt;2.5 亿，自然人占 <b>99.76%</b>，机构账户 &lt;0.24%（但机构持股市值与交易占比远超账户占比）。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> B 在境内用外币、H 在港交所；「一手 100 股」只是买入下限；跌停=流动性消失。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L3</span>从初创公司到上市公司（融）</h3>
+      <ul>
+        <li><b>股权 vs 债权</b>：股权—出让所有权、回报上不封顶、本金不还、控制权可能稀释；债权—固定利息、到期还本、不影响控制权、破产优先。</li>
+        <li>债权三法：银行贷款、发行债券、供应链融资；<b>核心标准 = 有无可预期的稳定现金流覆盖还款</b>。</li>
+        <li>轮次：种子/天使 → <b>A（验证）/B（复制）/C（规模）</b>（VC）→ D+/Pre-IPO（VC、对冲基金），不必走完。</li>
+        <li>三类股：<b>普通股</b>（二级流通、有投票权）/ <b>优先股</b>（类似债、不可二级流通、无投票权、清算优先）/ <b>预留股</b>（员工激励、类似期权）。</li>
+        <li><b>稀释</b>：增资由原股东之外的人认购 → 原股东比例下降；<b>反稀释</b> = 融资后补偿（现金/股权），不是禁止融资。</li>
+        <li><b>对赌 VAM</b>（估值调整）：业绩承诺、上市时间对赌、非财务指标；<b>俏江南</b>：2008 鼎晖 ~2 亿占 10.53%，约定 2012 前上市否则回购 → 2012.1 IPO 终止 → 张兰失去控制权。</li>
+        <li><b>上市流程</b>：股改 → 辅导（≥3 个月）→ 申报（招股说明书）→ 注册（交易所审核 + 证监会注册）。</li>
+        <li><b>AB 股</b>（同股不同权）：A 类 1 股多票（常见 10 票）由创始团队持有，<b>转让即转 B 类</b>；<b>A 股主板不允许，科创板允许</b>。美团：王兴 11.4% 股份 → 约 48% 投票权；腾讯 20% 是 B 类。</li>
+        <li><b>宇树</b>：10 轮融资，估值 1333 万 → 609 亿；PE 反推 51.72×6 亿 = 310.32 亿 ÷ 4 亿股 = <b>77.58 元</b>（现价 469.8）。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> 投资金额占比 ≠ 股权占比（苹果）；对赌≠赌博；主板禁 AB 股。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L4</span>收益与风险（数）</h3>
+      <ul>
+        <li>比较要用<b>收益率</b>：1000→2000 与 60→120 都是 5 日 +100%。</li>
+        <li><b>简单收益率</b> <span class="num">R = P<sub>t</sub>/P<sub>t−1</sub> − 1</span>（要求等时间差）。</li>
+        <li><b>对数收益率</b> <span class="num">r = ln(P<sub>t</sub>/P<sub>t−1</sub>)</span>；<span class="num">e<sup>r</sup> − 1 = R</span>；r 小时两者近似。优点：<b>对称</b>（+100% 再 −50% 回原点）、<b>连乘变连加</b>。</li>
+        <li>多期：<span class="num">P<sub>T</sub> = P<sub>0</sub>(1+R/n)<sup>n</sup> → P<sub>0</sub>e<sup>R</sup></span>（n→∞）。年利率 10% ≠ 半年 5%（半年复利实际 <b>10.25%</b>）。</li>
+        <li><b>波动率 = 样本标准差</b>（除以 T−1）；描述不确定性，<b>不是亏损概率</b>、不反映趋势。</li>
+        <li><b>VaR（95% 单边）</b>：<span class="num">μ − 1.645σ</span>；例 μ=5%、σ=2% → <b>1.71%</b>（95% 把握明天收益不低于 1.71%）。</li>
+        <li><b>夏普率</b> <span class="num">Sharpe = (R − R<sub>f</sub>)/σ</span>：每单位波动率的超额收益，可比不同风险水平；非唯一标准。</li>
+        <li>第一次小组作业：≥5 只主板、每组 10 万、3 周、<b>两次调仓</b>。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> 波动率≠亏损概率；VaR 说「不低于」；10% 年 ≠ 5% 半年。</div>
+    </div>
+
+  </div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P2 / 6</span></div>
+</section>
+
+<!-- ================= P3: L5–L8 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P3 · Lecture 5–8（史 · 信 · 技 · 策）</span></div>
+  <div class="cols2">
+
+    <div class="b">
+      <h3><span class="n">L5</span>2000 年互联网泡沫（史）</h3>
+      <ul>
+        <li><b>1929</b>：柯立芝繁荣；1927 再贴现率 4%→3.5%；10/24、10/29；道指 386→298 单日 −22%；1932 年 <b>36 点（−90%）</b>；失业率 25%；<b>1954</b> 才恢复。</li>
+        <li><b>1987.10.19 黑色星期一</b>：道指单日 <b>−22.6%</b>，第一次全球性暴跌（一周全球蒸发 2 万亿）；程序化交易 + 止损单连环；格林斯潘开盘前承诺提供流动性。主因：股价与实体脱节（1982–87 美股涨 3 倍、工业产出 +30.5%）。</li>
+        <li><b>关键区别 = 央行</b>：1929 美联储紧缩（1931 加息）+ 放任银行 + 清算主义；1987 美国积极干预。</li>
+        <li><b>LTCM 1998</b>：高杠杆 + 与华尔街深度绑定的<b>对手方网络</b> → 美联储组织救助；事后降息释放的流动性流入互联网股票。</li>
+        <li><b>纳指</b>：1995 ~1000 → <b>2000-03-10 峰值 5048.62</b>（5 年 +400%，1999 +85.6%；大型科技股 PE <b>125.9</b>）→ <b>2002-10-04 1139.90（−77%）</b>；2000/01/02：−39.3%、−21.1%、−31.5%。</li>
+        <li><b>破裂导火索</b>：CPI 2.7→3.8%、加息、2/10 年期倒挂；互联网用户增速 116%(94)→20%(99)；《巴伦周刊》207 家中 51 家现金流 12 个月内枯竭。</li>
+        <li><b>Pets.com</b>：亚马逊背书 + 网红吉祥物 + 生态叙事 + 超级碗 + 亏本定价；<b>互联网思维三前提</b>（边际成本→0、网络效应赢家通吃、用户增长无限）在卖狗粮上全不成立 → 2000-02 上市 11 美元，2000-11-07 倒闭（0.22 美元）。</li>
+        <li>代价：纳指 15 年才回峰；思科/英特尔 14–17 年；最差 25 家互联网股平均 <b>−95.7%</b>。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> 1929 单日 −12%/−22% 与累计 −90% 不要混；1987 主因是脱节；<b>泡沫根源 = 价格与价值脱节 + 风险定价失灵</b>。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L6</span>信息披露、噪音与信号（信）</h3>
+      <ul>
+        <li><b>信息四维度</b>：① 来源资质 ② 动机审视 ③ 可交叉验证 ④ 时效验证（长度/紧迫度/语义成比例）。</li>
+        <li>三个错误默认：来源可信度稳定、渠道安全、可信源发的内容也可信。</li>
+        <li><b>信号</b> = 能影响未来现金流/折现率/风险溢价、且尚未被充分定价；<b>杂音</b> = 不改变内在价值、但可引发短期波动。<b>同一信息对不同人可以是信号或杂音</b>（油价 vs 医药/能源股）。</li>
+        <li><b>有限关注理论</b>（卡尼曼 1973）：注意力稀缺 → ① 反应不足 ② 凸显效应 ③ 披露时机被利用（周五盘后发坏消息）④ 呈现方式影响判断。</li>
+        <li>叙事谬误 / 空想性错视 / 过度自信：人会在随机数据里看出“趋势”。</li>
+        <li><b>信息不对称</b>（Akerlof、Spence、Stiglitz，<b>2001 诺奖</b>）三来源：能力边界、激励扭曲、传递损耗 —— <b>无法完全消除</b>。</li>
+        <li><b>事件四象限</b>：预期且可预测（数据公布、政治事件）｜预期但不可预测（选举）｜未预期但可预测（金融事件）｜未预期且不可预测（突发事件）。</li>
+        <li>案例：<b>2008.9.8 联合航空</b>旧闻重发 → 股价几分钟 −75%（<b>时效验证</b>失败）；<b>2019 风语筑</b>同名公司裁员公告 → 603466 跌 7.5%（<b>可交叉验证</b>失败）；<b>2013 AP 假推文</b> → 标普 500 3 分钟蒸发 <b>1365 亿美元</b>，很快自动恢复（四维度全过，败在“渠道安全”；最该反思的是<b>杠杆</b>）。</li>
+      </ul>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L7</span>常见市场指标与局限（技）</h3>
+      <ul>
+        <li><b>价值</b>（未来现金流/风险/增长）vs <b>价格</b>（当下共识）；价格围绕价值波动。</li>
+        <li><b>有效市场假说（Fama, 1970）</b>：<b>弱有效</b>—反映历史信息（技术分析无效）；<b>半强有效</b>—反映全部公开信息（财报/新闻无用）；<b>强有效</b>—反映所有信息（含内幕）。</li>
+        <li><b>α</b> = 超额收益（超过同类资产/风险调整后）。</li>
+        <li>A 股一般认为<b>已到弱有效</b>：技术分析赚不到“持续稳定”的超额收益；有用的信号来自市场非完全理性（情绪、趋势偏差、羊群）。</li>
+        <li><b>技术指标五类</b>：指标类（MACD、RSI）、切线类（黄金分割、支撑阻力）、波浪类（艾略特）、K 线类、形态类。</li>
+        <li><b>MACD</b>：<span class="num">DIF = EMA12 − EMA26</span>；<span class="num">DEA = MA(DIF, 9)</span>；<span class="num">柱 = 2·(DIF − DEA)</span>。</li>
+        <li>MACD 四局限：数据滞后（要 26 日）、参数随意（12/26/9 来自经验）、震荡市<b>钝化</b>、信息全来自价格（无增量）。</li>
+        <li><b>K 线</b>（日本德川米市）：实体 = 开盘/收盘（A 股红涨绿跌，英文语境相反），影线 = 最高/最低；局限：时间周期矛盾（日线涨/月线跌）、认知偏差。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> 半强 ⊃ 弱 ⊃ 强（信息集越大）；“弱有效≠技术分析 100% 失效”。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L8</span>短期投资与长期投资（策）</h3>
+      <ul>
+        <li><b>投资 = 本金 × 收益率 × 年限 − 风险</b>。</li>
+        <li><b>短期</b>：赚价差，靠情绪与短期波动，<b>零和/负和博弈</b>；工具：股票、ETF、可转债、期货/期权。</li>
+        <li><b>长期</b>：赚成长，靠企业价值与货币贬值，<b>正和博弈</b>；工具：指数基金、组合、黄金。</li>
+        <li><b>短期风险</b> = 价格波动（情绪、资金流动、信息）；<b>长期风险</b> = <b>价值毁灭</b>（基本面恶化、行业衰退、通胀、治理、地缘）。</li>
+        <li>短期两法：① 顺势跟随，到极值撤出；② 极值抄底、回归均值撤出（<b>不适用 A 股</b>）。</li>
+        <li>短期四原则：止盈止损坚决、机会精不在多、不追高（宁可空仓）、别让情绪决策。</li>
+        <li><b>指标</b>：换手率 = 交易股数/总股数 ×100%；量比（&gt;1 比昨日活跃）；<b>PE</b>（成长、轻资产）；<b>PB</b>（重资产、传统如银行地产）——同类指标别混用。</li>
+        <li>长期：<b>核心竞争力</b>（品牌、专利、成本、网络效应）→ 最终问「<b>会不会被取代</b>」；配置三类（单一/多类别/跨市场）；政策 + 行业周期（导入/成长/成熟/衰退）；心理三件事（接受波动、忽略噪音、相信复利）。</li>
+        <li>投资四问：动机（投资 vs 投机）？能担多少风险？钱是否闲置？了解这个行业吗？</li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P3 / 6</span></div>
+</section>
+
+<!-- ================= P4: L9–L12 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P4 · Lecture 9–12（数 · 险 · 心 · 险）</span></div>
+  <div class="cols2">
+
+    <div class="b">
+      <h3><span class="n">L9</span>长期 / 短期投资方法（数）</h3>
+      <ul>
+        <li><b>CAPM</b>：<span class="num">E[R]=R<sub>f</sub>+β(E[R<sub>m</sub>]−R<sub>f</sub>)</span>；假设非系统性风险可分散、只给系统性风险定价。三局限：市场收益难构建（指数代理误差）、单一 β 解释力不足、忽略尾部极端风险。</li>
+        <li><b>FF3</b>（Fama-French，2013 诺奖）：<span class="num">R = α + β₁(R<sub>m</sub>−R<sub>f</sub>) + β₂·SMB + β₃·HML + ε</span>。</li>
+        <li><b>SMB</b>（small−big）：按账面市值比分 低/中/高（30/40/30）、按市值分 小/大 → 6 组；小盘组合均收益 − 大盘组合均收益；<b>β₂&gt;0 偏小盘</b>。</li>
+        <li><b>HML</b>（high−low）：高账面市值比（价值）− 低（成长）；<b>β₃&gt;0 偏价值</b>。</li>
+        <li>扩展：FF5（2015，加 RMW 盈利、CMA 投资）；Carhart 四因子（+动量）；FF3 只用 NYSE、剔除最小 30%。</li>
+        <li><b>GBM</b>（1965）：<span class="num">dS<sub>t</sub>=μS<sub>t</sub>dt+σS<sub>t</sub>dW<sub>t</sub></span>；解 <span class="num">S<sub>t+Δt</sub>=S<sub>t</sub>·exp[(μ−σ²/2)Δt+σ√Δt·Z]</span>，Z~N(0,1)；蒙特卡洛 = 切小片抽正态。</li>
+        <li><b>均值回归</b>：<span class="num">z=(r−μ)/σ</span>，极低买/极高卖（假设差值正态、偏离会被纠正）。</li>
+        <li><b>成对交易</b>：选相关性最高的 B；<span class="num">R<sub>A</sub>=α+βR<sub>B</sub>+ε</span>，对残差建 z 值，偏离开仓、回归平仓。</li>
+        <li>作业：长期 FF3 三组合 → 排序1（α）；2025 权重不变 → 超额收益 → 排序2；短期：2 只、≥3 个月日收益、<b>禁 1/2/5/10 月</b>、每次 100 股、<b>月末清仓</b>。</li>
+      </ul>
+      <div class="note"><span class="warn">⚠</span> FF3 顺序：β₁ 市场、β₂ 规模(SMB)、β₃ 价值(HML)；GBM 漂移项是 μ−σ²/2。</div>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L10</span>系统性 / 非系统性风险（险）</h3>
+      <ul>
+        <li><b>系统性</b>：全局因素（宏观、政策、战争、利率）波及全市场，<b>不可分散</b>；<b>非系统性</b>：特定公司/行业（经营、财务、道德），<b>可分散</b>。</li>
+        <li><b>组合方差</b>：<span class="num">σ<sub>p</sub>² = Σw<sub>i</sub>²σ<sub>i</sub>² + Σ<sub>i≠j</sub> w<sub>i</sub>w<sub>j</sub>σ<sub>i</sub>σ<sub>j</sub>ρ<sub>ij</sub></span>（个体方差 + 协方差）。</li>
+        <li>分散化：N 从 1→<b>20–30 只</b>波动下降最快，之后边际递减；<b>ρ=1</b>（千股跌停）时 → <span class="num">σ<sub>p</sub>²=2Σw<sub>i</sub>²σ<sub>i</sub>²</span>，分散失效。</li>
+        <li>非系统性风险失效三因：权重分配基于历史、危机时相关性趋向 1、杠杆让非系统性 → 系统性。</li>
+        <li>系统性风险规避：国债/黄金/现金；衍生品套保；仓位与杠杆管理。</li>
+        <li><b>2008 链条</b>：低利率 + 居者有其屋 → 次贷 → <b>MBS</b> 打包 → <b>CDO</b> 混装 → <b>CDS</b>（AIG 承保）→ 高盛反向买保险 → 2004 起加息 → 断供 → 房价跌 → AIG 赔不起 → 雷曼。</li>
+        <li><b>雷曼</b>：MBS 最大持有方，<b>杠杆 30+ 倍（2008 初 32 倍）</b> → 资产跌 <b>3%</b> 就资不抵债；短期债 &gt;40%，靠借新还旧。</li>
+        <li><b>救 AIG 弃雷曼</b>：AIG 的 CDS 会连锁引爆全球银行；雷曼“相对可控”，且要传递道德风险信号；救雷曼估 60 亿 vs 善后近 12 万亿；TARP 7000 亿。</li>
+      </ul>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L11</span>投资者的心理陷阱（心）</h3>
+      <ul>
+        <li><b>理性经济人</b>：给定约束下目标最优化（微观基础 / 一般均衡 / 博弈论前提）。</li>
+        <li><b>心理账户</b>（卡尼曼 & 特沃斯基）：按来源/用途/时间把钱分账户、各定规则 → 丢票 vs 丢背包。</li>
+        <li><b>前景理论</b>：收益情境<b>风险规避</b>、损失情境<b>风险寻求</b>；对损失更敏感（损失厌恶）。</li>
+        <li><b>处置效应</b>：过久持有亏损股、过快卖掉盈利股（卖出亏损=承认痛苦）。</li>
+        <li><b>凸显理论</b>（Bordalo 2012）：注意力被“凸显”状态吸引，决策权重超过客观概率。</li>
+        <li><b>过度自信三种</b>：Overprecision（过度评价/精度）、Overestimation（过高估计/能力）、Overplacement（过高定位/优于他人）；来源：知识错觉、控制错觉、过度外推。</li>
+        <li>传统 vs 行为：理性经济人 vs 有限理性；期望效用 vs 前景理论/心理账户；无偏处理 vs 系统偏差；有效市场 vs 可长期偏离。</li>
+        <li><b>三条护栏</b>：损失厌恶→交易前定规则、触及就执行；心理账户→信息归同一账户；过度自信→常校准、客观评价交易。</li>
+      </ul>
+    </div>
+
+    <div class="b">
+      <h3><span class="n">L12</span>极端风险：杠杆与流动性危机（险）</h3>
+      <ul>
+        <li><b>杠杆</b>：少量自有资金作抵押换更多资金；不改变收益率、放大基数；有成本；<b>保证金</b>决定风险上限。</li>
+        <li><b>margin call 四方式</b>：存现金、转担保品、自行部分卖出、协商展期；逾期 → <b>强平</b>；不够（<b>穿仓</b>）继续追缴。</li>
+        <li><b>两融</b>：半年交易经验 + 20 日均 50 万；杠杆约 <b>1:1</b>；<b>唯一场内</b>融资渠道；证监会+交易所+证金公司三方监管。</li>
+        <li><b>伞形信托</b>（已叫停）：优先（银行理财，<b>7–8%</b>）/劣后（投资者）分级；<b>1:3–1:4</b>；门槛 100 万；<b>预警 90%、强平 85%</b>；母账户 → 监管盲区。</li>
+        <li>结构化产品：单账户、可议杠杆与风控线、强平更干脆。</li>
+        <li><b>互联网配资</b>（HOMS、P2P）：<b>1:4–1:5，极端 1:10</b>；几百元可上 5 倍；一键清仓；三不管；期限错配 + 资金池。</li>
+        <li><b>2015 数据</b>：6/12 <b>5178</b> → 8/26 <b>2850</b>；6/15–7/8 的 <b>17 个交易日 −32%</b>；7/7 <b>1700 只跌停</b>；7/8 <b>1400 家停牌（35%）</b>；到 12 月市值蒸发 <b>22.3 万亿</b>，户均 −4.37 万。</li>
+        <li>杠杆资金约 <b>5 万亿</b>：两融 2.27 + 伞形等 1.8 + 民间 1；占流通 <b>19.6%</b>。</li>
+        <li><b>机制</b>：下跌 → 强平 → 卖压 → 再跌 → 次高杠杆再强平（螺旋）；证监会清查场外配资引爆存量。</li>
+        <li>救市：降准降息解决<b>宏观流动性</b>、国家队买解决<b>微观价格</b>；未解决<b>杠杆无序收缩</b>与<b>卖方流动性</b>。</li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P4 / 6</span></div>
+</section>
+
+<!-- ================= P5: 公式总表 + 必记数字 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P5 · 公式总表 + 必记数字</span></div>
+
+  <div class="two">
+    <div>
+      <h2>公式总表</h2>
+      <table class="kv">
+        <thead><tr><th style="width:26%">名称</th><th>公式</th></tr></thead>
+        <tbody>
+          <tr><td>简单收益率</td><td><span class="m">R = P<sub>t</sub>/P<sub>t−1</sub> − 1</span></td></tr>
+          <tr><td>对数收益率</td><td><span class="m">r = ln(P<sub>t</sub>/P<sub>t−1</sub>)；e<sup>r</sup> − 1 = R</span></td></tr>
+          <tr><td>复利极限</td><td><span class="m">P<sub>T</sub> = P<sub>0</sub>(1+R/n)<sup>n</sup> → P<sub>0</sub>e<sup>R</sup></span></td></tr>
+          <tr><td>波动率</td><td><span class="m">σ = √[ Σ(R<sub>t</sub>−R̄)² / (T−1) ]</span></td></tr>
+          <tr><td>VaR（95% 单边）</td><td><span class="m">μ − 1.645σ</span></td></tr>
+          <tr><td>夏普比率</td><td><span class="m">(R − R<sub>f</sub>) / σ</span></td></tr>
+          <tr><td>CAPM</td><td><span class="m">E[R] = R<sub>f</sub> + β(E[R<sub>m</sub>] − R<sub>f</sub>)</span></td></tr>
+          <tr><td>FF3</td><td><span class="m">R = α + β₁(R<sub>m</sub>−R<sub>f</sub>) + β₂·SMB + β₃·HML + ε</span></td></tr>
+          <tr><td>GBM 的解</td><td><span class="m">S<sub>t+Δt</sub> = S<sub>t</sub>·exp[(μ−σ²/2)Δt + σ√Δt·Z]</span></td></tr>
+          <tr><td>组合方差</td><td><span class="m">σ<sub>p</sub>² = Σw<sub>i</sub>²σ<sub>i</sub>² + Σ<sub>i≠j</sub> w<sub>i</sub>w<sub>j</sub>σ<sub>i</sub>σ<sub>j</sub>ρ<sub>ij</sub></span></td></tr>
+          <tr><td>ρ=1 极端</td><td><span class="m">σ<sub>p</sub>² = 2Σw<sub>i</sub>²σ<sub>i</sub>²</span></td></tr>
+          <tr><td>反稀释</td><td><span class="m">CP2 = CP1·(X+Y)/(X+Z)</span></td></tr>
+          <tr><td>MACD</td><td><span class="m">DIF=EMA12−EMA26；DEA=MA(DIF,9)；柱=2(DIF−DEA)</span></td></tr>
+          <tr><td>z 值</td><td><span class="m">z = (x − μ)/σ</span></td></tr>
+          <tr><td>成对交易</td><td><span class="m">R<sub>A</sub> = α + βR<sub>B</sub> + ε（对 ε 建 z）</span></td></tr>
+          <tr><td>投资结果</td><td><span class="m">本金 × 收益率 × 年限 − 风险</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h2>必记数字</h2>
+      <table class="kv">
+        <thead><tr><th style="width:30%">时间 / 数字</th><th>事件 / 含义</th></tr></thead>
+        <tbody>
+          <tr><td>1602 / 1609</td><td>东印度公司发股 / 阿姆斯特丹交易所</td></tr>
+          <tr><td>1792 / 1817</td><td>梧桐树协议 / 纽交所前身</td></tr>
+          <tr><td>1929.10.24 / 10.29</td><td>黑色星期四 / 黑色星期二（单日 −12%）</td></tr>
+          <tr><td>1929→1932</td><td>381 → 41 点（−89%）；1954 回峰</td></tr>
+          <tr><td>1933 / 1934</td><td>《证券法》/《证券交易法》+ SEC</td></tr>
+          <tr><td>1971 / 1990</td><td>纳斯达克 / 上交所、深交所</td></tr>
+          <tr><td>1987.10.19</td><td>黑色星期一，道指 −22.6%</td></tr>
+          <tr><td>1998</td><td>LTCM 危机（美联储救助）</td></tr>
+          <tr><td>2000.3.10 → 2002.10.4</td><td>纳指 5048.62 → 1139.90（−77%）</td></tr>
+          <tr><td>2000 科技股 PE</td><td>125.9 倍</td></tr>
+          <tr><td>2013</td><td>Fama 诺奖；AP 假推文 3 分钟 1365 亿</td></tr>
+          <tr><td>2014 / 2016</td><td>沪港通 / 深港通</td></tr>
+          <tr><td>2015.6.12 → 8.26</td><td>5178 → 2850；17 日 −32%</td></tr>
+          <tr><td>2015 极端日</td><td>1700 只跌停；1400 家停牌（35%）</td></tr>
+          <tr><td>2015 杠杆</td><td>5 万亿（2.27+1.8+1）；占 19.6%</td></tr>
+          <tr><td>2015 亏损</td><td>市值 −22.3 万亿；户均 −4.37 万</td></tr>
+          <tr><td>2008</td><td>雷曼 32 倍杠杆；60 亿 vs 12 万亿；TARP 7000 亿</td></tr>
+          <tr><td>2026.7</td><td>5541 家上市公司；市值 110.5 万亿；自然人 99.76%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="box" style="margin-top:3mm">
+    <h4>数字类快问快答（考场上直接对）</h4>
+    <div class="note">
+      涨跌幅：主板 ±10% · 科创 ±20% · 创业 ±20% · 北交所 ±30%（首日不设限）　|　
+      投资者门槛：科创 50 万+2 年 · 创业 10 万+2 年 · 北交所 50 万+2 年 · 港股通 50 万（20 日均）+测试+C4　|　
+      两融：半年+20 日均 50 万；杠杆 1:1　|　伞形：1:3–1:4，预警 90%、强平 85%　|　
+      配资：1:4–1:5，最高 1:10　|　印花税 0.05%（仅卖）　|　1 手 = 100 股　|　
+      北交所最低市值门槛 2 亿（远低科创/创业 10 亿）　|　科创“4+5”研发占比 5%、研发人员 10%、专利 5 项、营收增速 20%　|　
+      辅导期 ≥3 个月　|　主板：3 年净利 3000 万 / 股本 5000 万 / 开业 ≥3 年。
+    </div>
+  </div>
+
+
+  <div class="box" style="margin-top:3mm">
+    <h4>第二次作业流程（考到方法就照这个写）</h4>
+    <div class="note">
+      <b>长期（FF3）</b>：2023-01-01~2024-12-31 日收益率 → 建 3 个组合 → OLS 回归得 α、β₁、β₂、β₃、t、R² → 按 α 高低 = <b>排序1</b> → 权重不变代入 2025 → 每日超额 = 实际收益 − [r<sub>f</sub>+β₁(Rm−Rf)+β₂SMB+β₃HML] → 取均值 = <b>排序2</b> → 对比两排序是否一致。<br>
+      <b>短期（模拟交易）</b>：回看 ≥3 个月日收益 → 选 2 只（相关最高）→ 交易前写死规则（入场/止盈/止损）→ 每次 100 股、可多可空、<b>月末最后一日清仓</b> → 记录每笔 → 客观分析（评分不看盈亏）。<br>
+      <b>口径</b>：CSMAR 三因子 <b>P9706</b>（沪深 A，不含创业/科创），字段 RiskPremium1 / SMB1 / HML1，流通市值加权；<b>α 年化 = 日 α × 243</b>；rf = 1.1%/年 ÷365；停牌日按 0 收益。
+    </div>
+  </div>
+
+  <h2 style="margin-top:2.5mm">10 道最可能考的简答 · 要点速答</h2>
+  <div class="cols2" style="font-size:7.7pt">
+    <ul>
+      <li><b>股票市场的四大经济功能？</b> 融资（永久资金免还本）、资源配置（用脚投票）、价格发现、风险管理（分散/减持）。</li>
+      <li><b>为什么散户主导会放大波动？</b> 情绪驱动、短期波动被放大、信息传播快也易失真（2.5 亿投资者、99.76% 自然人）。</li>
+      <li><b>AB 股是什么，为什么用？</b> 同股不同权：A 类一股多票、转让即转 B 类；给创始人控制权保护（美团王兴 11.4%→48% 票）。</li>
+      <li><b>有效市场三种形式与含义？</b> 弱（历史→技术分析无效）、半强（公开信息→财报无用）、强（含内幕→无人能超额）。</li>
+      <li><b>简述 CAPM 的局限。</b> 市场组合难构建（指数代理误差）、单一 β 解释不足、忽略尾部极端风险。</li>
+      <li><b>FF3 的 SMB / HML 怎么构造？</b> 先按账面市值比 30/40/30 分三组、再按市值 50/50 分两组 → 6 组；SMB = 小盘均收益 − 大盘；HML = 高 B/M（价值）− 低 B/M（成长）。</li>
+      <li><b>为什么分散化不能消除系统性风险？</b> 系统性风险来自共同因子，危机时 ρ→1（千股跌停），σp² 退化为 2Σw²σ²。</li>
+      <li><b>2008 年的风险是如何从非系统性变成系统性的？</b> 次贷（非系统）→ MBS/CDO 混装 → CDS 保险（AIG）→ 杠杆与恐慌 → 雷曼倒闭传染。</li>
+      <li><b>处置效应是什么？怎么应对？</b> 过久持有亏损、过快卖盈（损失厌恶/前景理论）；交易前定规则、触及就执行。</li>
+      <li><b>2015 股灾的机制与救市为何无效？</b> 去杠杆强平螺旋（5 万亿杠杆、19.6%）；只解决宏观流动性与价格，未解决杠杆无序收缩与卖方流动性。</li>
+    </ul>
+  </div>
+
+  
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P5 / 6</span></div>
+</section>
+
+<!-- ================= P6: 对比表 + 易错点 ================= -->
+<section class="page">
+  <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P6 · 六张对比表 + 全部易错点</span></div>
+
+  <h2>六张必背对比表</h2>
+
+  <div class="two">
+    <div>
+      <h3>① 股权融资 vs 债权融资（L3）</h3>
+      <table class="kv">
+        <thead><tr><th>维度</th><th>股权</th><th>债权</th></tr></thead>
+        <tbody>
+          <tr><td>本质</td><td>出让所有权换资金</td><td>借钱并承诺还本付息</td></tr>
+          <tr><td>对方</td><td>股东（合伙人）</td><td>债权人</td></tr>
+          <tr><td>回报</td><td>分红、增值；<b>上不封顶</b></td><td>固定利息</td></tr>
+          <tr><td>本金</td><td>不归还</td><td>必须还</td></tr>
+          <tr><td>控制权</td><td>可能被稀释</td><td>不影响</td></tr>
+          <tr><td>优先顺序</td><td>资不抵债时分残值</td><td><b>先还债、再分红</b></td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:3mm">② 有效市场三形式（L7）</h3>
+      <table class="kv">
+        <thead><tr><th>形式</th><th>价格反映</th><th>结论</th></tr></thead>
+        <tbody>
+          <tr><td>弱有效</td><td>历史价格/成交量</td><td>技术分析无效</td></tr>
+          <tr><td>半强有效</td><td>+ 全部公开信息（财报/新闻）</td><td>公开信息无用</td></tr>
+          <tr><td>强有效</td><td>+ 内幕信息（所有信息）</td><td>无人能获超额收益</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:3mm">③ 短期 vs 长期投资（L8）</h3>
+      <table class="kv">
+        <thead><tr><th></th><th>短期</th><th>长期</th></tr></thead>
+        <tbody>
+          <tr><td>赚什么</td><td>价差（情绪/波动）</td><td>成长（价值/通胀）</td></tr>
+          <tr><td>博弈</td><td><b>零和 / 负和</b></td><td><b>正和</b></td></tr>
+          <tr><td>主要风险</td><td>价格波动</td><td>价值毁灭</td></tr>
+          <tr><td>要设止损</td><td>是（严格）</td><td>一般不设</td></tr>
+          <tr><td>工具</td><td>股票/ETF/可转债/期货期权</td><td>指数基金/组合/黄金</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3>④ 系统性 vs 非系统性风险（L10）</h3>
+      <table class="kv">
+        <thead><tr><th></th><th>系统性</th><th>非系统性</th></tr></thead>
+        <tbody>
+          <tr><td>来源</td><td>宏观/政策/战争/利率</td><td>公司/行业自身</td></tr>
+          <tr><td>范围</td><td>全市场</td><td>特定公司或行业</td></tr>
+          <tr><td>分散</td><td><b>不可</b>分散</td><td>可分散（ρ&lt;1 时）</td></tr>
+          <tr><td>对策</td><td>国债/黄金/现金/衍生品/降杠杆</td><td>多样化、相关性分散、剔除差公司</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:3mm">⑤ 传统金融 vs 行为金融（L11）</h3>
+      <table class="kv">
+        <thead><tr><th></th><th>传统</th><th>行为</th></tr></thead>
+        <tbody>
+          <tr><td>人的假设</td><td>理性经济人</td><td>有限理性/自控/自利</td></tr>
+          <tr><td>决策依据</td><td>期望效用最大</td><td>前景理论/心理账户</td></tr>
+          <tr><td>信息处理</td><td>无偏、及时、一致</td><td>损失厌恶、过度自信、锚定、框架</td></tr>
+          <tr><td>市场</td><td>价格反映基本面</td><td>偏差聚合 → 泡沫/崩盘/动量/处置</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:3mm">⑥ 四种杠杆工具（L12）</h3>
+      <table class="kv">
+        <thead><tr><th>工具</th><th>杠杆</th><th>关键点</th></tr></thead>
+        <tbody>
+          <tr><td>两融</td><td>1:1</td><td>场内唯一；50 万+半年；强平自动</td></tr>
+          <tr><td>伞形信托</td><td>1:3–1:4</td><td>优/劣后；预警 90%/强平 85%；母账户看不见</td></tr>
+          <tr><td>结构化产品</td><td>可议</td><td>单账户；强平更干脆</td></tr>
+          <tr><td>互联网配资</td><td>1:4–1:5，最高 1:10</td><td>HOMS；门槛极低；三不管；一键清仓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 style="margin-top:3.5mm">易错点清单（考前 5 分钟看这一栏）</h2>
+  <div class="cols2" style="font-size:8.1pt">
+    <ul>
+      <li><span class="warn">⚠</span> 股票是所有权凭证，不是「借给公司」。</li>
+      <li><span class="warn">⚠</span> 1933《证券法》管发行（披露/注册）；1934《证券交易法》管交易并设 SEC。</li>
+      <li><span class="warn">⚠</span> B 股在境内、外币交易；H 股在港交所、港币。</li>
+      <li><span class="warn">⚠</span> 「1 手 100 股」是买入下限；卖出无股数限制。</li>
+      <li><span class="warn">⚠</span> 半强有效 ⊃ 弱有效；强有效 ⊃ 半强（信息集越大）。</li>
+      <li><span class="warn">⚠</span> 涨跌幅：主板 ±10、科创 ±20、创业 ±20、北交所 ±30。</li>
+      <li><span class="warn">⚠</span> 印花税只在<b>卖出</b>收 0.05%。</li>
+      <li><span class="warn">⚠</span> 投资金额占比 ≠ 股权占比；主板不允许 AB 股（科创板允许）。</li>
+      <li><span class="warn">⚠</span> 反稀释不是禁止融资，是事后补偿；对赌 ≠ 赌博。</li>
+      <li><span class="warn">⚠</span> 10% 年利率 ≠ 5% 半年利率（实际 10.25%）。</li>
+      <li><span class="warn">⚠</span> 波动率不是亏损概率；VaR 是「<b>不低于</b> 1.71%」。</li>
+      <li><span class="warn">⚠</span> 1929 单日 −12%/−22% 与 1929–1932 累计 −90% 不是同一件事。</li>
+      <li><span class="warn">⚠</span> 1929 美联储<b>紧缩</b>（清算主义）；1987/2008 是干预。</li>
+      <li><span class="warn">⚠</span> 联合航空 = 时效验证失败；风语筑 = 可交叉验证失败；AP 假推文 = 渠道安全。</li>
+      <li><span class="warn">⚠</span> 信号/杂音是「对谁而言」；有限关注异象四种。</li>
+      <li><span class="warn">⚠</span> MACD 是<b>滞后</b>指标；参数 12/26/9 来自经验不是数学。</li>
+      <li><span class="warn">⚠</span> “极值抄底”的均值回归「不适用 A 股」（课件原话）。</li>
+      <li><span class="warn">⚠</span> FF3 顺序：β₁ 市场、β₂ 规模(SMB)、β₃ 价值(HML)；RiskPremium 已是 Rm−Rf，别再扣 rf。</li>
+      <li><span class="warn">⚠</span> GBM 解里是 (μ − σ²/2)，不是 μ。</li>
+      <li><span class="warn">⚠</span> 处置效应 = <b>卖盈持亏</b>（别写成卖亏持盈）。</li>
+      <li><span class="warn">⚠</span> 伞形信托预警 90%、强平 85%；两融场内、伞形场外。</li>
+      <li><span class="warn">⚠</span> 雷曼 32 倍杠杆 → 资产跌 3% 就资不抵债；救 AIG 弃雷曼。</li>
+    </ul>
+  </div>
+
+
+<h2 style="margin-top:3mm">英文缩写速查</h2>
+<div class="cols3" style="font-size:7.8pt;line-height:1.5">
+  <div class="b"><b>SMB</b> 小减大（规模因子）　<b>HML</b> 高减低（价值因子）　<b>CAPM</b> 资本资产定价　<b>FF3</b> 三因子　<b>GBM</b> 几何布朗运动　<b>VaR</b> 在险价值　<b>EMH</b> 有效市场假说</div>
+  <div class="b"><b>MBS</b> 房贷支持证券　<b>CDO</b> 担保债务凭证　<b>CDS</b> 信用违约互换　<b>TARP</b> 救助计划（7000 亿）　<b>VAM</b> 估值调整（对赌）　<b>HOMS</b> 配资分仓系统　<b>ETF</b> 交易型开放式指数基金</div>
+  <div class="b"><b>SEC</b> 美国证监会　<b>ST</b> 其他风险警示　<b>*ST</b> 退市风险警示　<b>PT</b> 特别转让　<b>IPO</b> 首次公开发行　<b>VC</b> 风险投资　<b>PE</b> 市盈率　<b>PB</b> 市净率　<b>DIF/DEA</b> MACD 快慢线</div>
+</div>
+
+<div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P6 / 6</span></div>
+</section>
+
+</body>
+</html>
