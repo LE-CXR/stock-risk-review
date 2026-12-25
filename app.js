@@ -88,7 +88,10 @@
           <span class="tag">${(l.points || []).length} 考点</span><span class="tag">${(l.quiz || []).length} 题</span>
           ${done.has(l.n) ? '<span class="chk">✓ 已复习</span>' : ""}</div></div>`;
     }).join("");
-    return `<div class="grid">${cards || '<p>没有匹配的内容。</p>'}</div>
+    const ex = (D.exam && !q) ? `<div style="background:var(--warn-soft);border:1px solid var(--line);border-radius:12px;padding:9px 14px;margin-bottom:14px;font-size:13px;line-height:1.7">
+      <b>📝 考试信息</b>　${esc(D.exam.when)}　·　${esc(D.exam.open)}　·　${esc(D.exam.parts)}
+      <span style="color:var(--muted)">　·　${esc(D.exam.note)}</span></div>` : "";
+    return ex + `<div class="grid">${cards || '<p>没有匹配的内容。</p>'}</div>
       ${q ? "" : `<p style="margin-top:18px;color:var(--muted);font-size:12.5px">${esc(D.note)}　·　快捷键：← / → 切换讲，按 / 搜索。</p>`}`;
   }
   function bindHome() {
