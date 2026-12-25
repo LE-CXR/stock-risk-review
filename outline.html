@@ -20,9 +20,9 @@
   .pf { position: absolute; left: 11mm; right: 11mm; bottom: 6mm; display: flex; justify-content: space-between;
         font-size: 7pt; color: #555; border-top: .2mm solid #999; padding-top: 1mm; }
 
-  h1 { font-family: "Microsoft YaHei", "微软雅黑", sans-serif; font-size: 25pt; margin: 0 0 1.5mm; letter-spacing: -.01em; }
-  .sub { font-size: 10.5pt; color: #333; margin-bottom: 3mm; }
-  .meta { font-size: 8pt; color: #666; margin-bottom: 5mm; }
+  h1 { font-family: "Microsoft YaHei", "微软雅黑", sans-serif; font-size: 21pt; margin: 0 0 1mm; letter-spacing: -.01em; }
+  .sub { font-size: 9.5pt; color: #333; margin-bottom: 2mm; }
+  .meta { font-size: 7.6pt; color: #666; margin-bottom: 3mm; }
   h2 { font-family: "Microsoft YaHei", sans-serif; font-size: 11pt; margin: 0 0 1.6mm; padding-bottom: .6mm; border-bottom: .35mm solid #1f5eff; }
   h3 { font-family: "Microsoft YaHei", sans-serif; font-size: 9.3pt; margin: 0 0 1mm; }
   h3 .n { display: inline-block; background: #1f5eff; color: #fff; font-size: 7.4pt; padding: 0 1.4mm; border-radius: .8mm; margin-right: 1.2mm; vertical-align: 1px;}
@@ -44,40 +44,44 @@
   .note { font-size: 7.4pt; color: #555; }
   .box { border: .3mm solid #1f5eff; border-radius: 1.2mm; padding: 1.8mm 2.2mm; background: #f6f9ff; margin-bottom: 2.6mm; }
   .box h4 { margin: 0 0 .8mm; font-size: 8.6pt; font-family: "Microsoft YaHei", sans-serif; }
-  .kw { font-size: 7.6pt; line-height: 1.55; }
+  .kw { font-size: 7.1pt; line-height: 1.42; }
   .kw span { display: inline-block; margin-right: 1.6mm; white-space: nowrap; }
   .kw i { font-style: normal; color: #1f5eff; font-weight: 700; }
   .idx td { font-size: 7.8pt; padding: 1mm 1.2mm; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
   .hit { background: #fff3cd; padding: 0 .6mm; }
+  .tab { position: absolute; right: 0; top: 0; width: 7.2mm; height: 46mm; border-radius: 1.6mm 0 0 1.6mm;
+         color: #fff; font-family: "Microsoft YaHei", sans-serif; font-size: 8.2pt; font-weight: 700;
+         writing-mode: vertical-rl; transform: rotate(180deg); display: flex; align-items: center; justify-content: center;
+         letter-spacing: .08em; line-height: 1.15; text-align: center; }
+  .pgno { font-size: 12pt; font-weight: 700; color: #1f5eff; font-family: "Times New Roman", serif; letter-spacing: .02em; }
+  table.fast { width:100%; border-collapse: collapse; font-size: 7.8pt; margin-top: .8mm; }
+  table.fast td { border-bottom: .2mm solid #c9d1db; padding: .55mm 1.1mm; }
+  table.fast td:first-child { font-weight: 700; width: 37%; }
+  table.fast td:last-child { color: #1f5eff; font-weight: 700; }
 </style>
 </head>
 <body>
 
 <!-- ================= P1 封面 + 目录 + 关键词索引 ================= -->
 <section class="page">
+  <div class="tab" style="top:16mm;background:#5d6b7d">封面</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲（14 讲压缩版）</span><span>P1 · 封面 / 目录 / 关键词索引</span></div>
 
   <h1>股票市场风险与分析<br>期末开卷提纲</h1>
   <div class="sub">14 讲压缩版 · 每讲一页读得完 · 带页码与关键词索引</div>
-  <div class="meta">2026 秋 · 叶子文（经济系）　|　依据 Lecture 1–14 课件整理　|　共 7 页：P1 目录+索引+考试信息 · P2 L1–L4 · P3 L5–L8 · P4 L9–L12 · P5 L13–L14 · P6 公式+数字 · P7 对比表+易错点</div>
+  <div class="meta">2026 秋 · 叶子文（经济系）　|　依据 Lecture 1–14　|　共 7 页：P1 目录+考试信息 · P2–P4 L1–L12 · P5 L13–L14 · P6 公式+数字 · P7 对比+易错</div>
 
   <div class="box">
-    <h4>怎么用（开卷考试 3 步）</h4>
-    <ul>
-      <li><b>① 先看目录</b>：每讲一行「核心一句话 + 在 P几」，题目问哪讲直接翻页。</li>
-      <li><b>② 再查关键词</b>：看到题目里的专有名词（如 SMB、伞形信托、处置效应），在下面的关键词索引里找到讲号。</li>
-      <li><b>③ 公式看 P5</b>，别混的对比和所有坑都在 <b>P6</b>；旁边标 <span class="warn">⚠</span> 的就是易错点。</li>
-    </ul>
-  </div>
-
-  <div class="box" style="border-color:#b3261e;background:#fff6f5">
-    <h4 style="color:#b3261e">考试信息（Lecture 14 公布）</h4>
-    <div class="note" style="font-size:8pt;line-height:1.5">
-      <b>第 18 周上课期间 · 开卷 · 可带计算器</b>　|　时间 <b>15:45–17:15</b>（1.5 小时）　|　考试过程中不能去卫生间<br>
-      <b>题型与分值</b>：单选 <b>20 题 × 2 = 40 分</b>　·　判断 <b>10 题 × 2 = 20 分</b>　·　<b>归纳题 1 题 = 20 分</b>　·　<b>综述题 1 题 = 20 分</b><br>
-      含计算内容 → 看 P6 公式总表；归纳 / 综述 → 看 P5 答题模板 + P7 对比表。
-    </div>
+    <h4>10 秒定位表 —— 先看题目里出现什么词，再翻页</h4>
+    <table class="fast">
+      <tr><td>年份 / 数字 / 金额 / 人名</td><td>P6 必记数字；人名案例再看 P1 关键词索引</td></tr>
+      <tr><td>公式 / 计算（VaR、夏普、GBM、组合方差…）</td><td>P6 公式总表（+ P2 L4、P4 L9 推导）</td></tr>
+      <tr><td>两个概念的区别 / 比较</td><td>P7 六张对比表（股权vs债权、EMH、短vs长、系统vs非系统、传统vs行为、四种杠杆）</td></tr>
+      <tr><td>案例、公司、事件（联合航空 / Pets.com / 雷曼 / 俏江南…）</td><td>P1 关键词索引 → 该讲的 ⚠ 与考点</td></tr>
+      <tr><td>制度规则（涨跌幅、门槛、费用、T+1）</td><td>P2 L2 + P6 底部快问快答</td></tr>
+      <tr><td>归纳 / 综述怎么写；哪项是错的</td><td>P5 答题模板；P7 易错点清单（25 条）</td></tr>
+    </table>
   </div>
 
   <h2>目录</h2>
@@ -121,11 +125,12 @@
 
   
 
-  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P1 / 7</span></div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P1 / 7</span></div>
 </section>
 
 <!-- ================= P2: L1–L4 ================= -->
 <section class="page">
+  <div class="tab" style="top:30mm;background:#1f5eff">L1–4</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P2 · Lecture 1–4（史 · 制 · 融 · 数）</span></div>
   <div class="cols2">
 
@@ -191,11 +196,12 @@
     </div>
 
   </div>
-  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P2 / 7</span></div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P2 / 7</span></div>
 </section>
 
 <!-- ================= P3: L5–L8 ================= -->
 <section class="page">
+  <div class="tab" style="top:48mm;background:#0e8a6a">L5–8</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P3 · Lecture 5–8（史 · 信 · 技 · 策）</span></div>
   <div class="cols2">
 
@@ -259,11 +265,12 @@
     </div>
 
   </div>
-  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P3 / 7</span></div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P3 / 7</span></div>
 </section>
 
 <!-- ================= P4: L9–L12 ================= -->
 <section class="page">
+  <div class="tab" style="top:30mm;background:#b3261e">L9–12</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P4 · Lecture 9–12（数 · 险 · 心 · 险）</span></div>
   <div class="cols2">
 
@@ -328,12 +335,13 @@
     </div>
 
   </div>
-  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P4 / 7</span></div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P4 / 7</span></div>
 </section>
 
 
 <!-- ================= P5: L13–L14 ================= -->
 <section class="page">
+  <div class="tab" style="top:70mm;background:#a86a00">L13–14</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P5 · Lecture 13–14（组合 · 高频）</span></div>
   <div class="cols2">
 
@@ -392,11 +400,12 @@
     </div>
   </div>
 
-<div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P5 / 7</span></div>
+<div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P5 / 7</span></div>
 </section>
 
 <!-- ================= P6: 公式总表 + 必记数字 ================= -->
 <section class="page">
+  <div class="tab" style="top:40mm;background:#6b46c1">公式</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P6 · 公式总表 + 必记数字</span></div>
 
   <div class="two">
@@ -492,11 +501,12 @@
   </div>
 
   
-  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P6 / 7</span></div>
+  <div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P6 / 7</span></div>
 </section>
 
 <!-- ================= P6: 对比表 + 易错点 ================= -->
 <section class="page">
+  <div class="tab" style="top:96mm;background:#333333">对比</div>
   <div class="ph"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P7 · 六张对比表 + 全部易错点</span></div>
 
   <h2>六张必背对比表</h2>
@@ -611,7 +621,7 @@
   <div class="b"><b>SEC</b> 美国证监会　<b>ST</b> 其他风险警示　<b>*ST</b> 退市风险警示　<b>PT</b> 特别转让　<b>IPO</b> 首次公开发行　<b>VC</b> 风险投资　<b>PE</b> 市盈率　<b>PB</b> 市净率　<b>DIF/DEA</b> MACD 快慢线</div>
 </div>
 
-<div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span>P7 / 7</span></div>
+<div class="pf"><span>股票市场风险与分析 · 期末开卷提纲</span><span class="pgno">P7 / 7</span></div>
 </section>
 
 </body>
